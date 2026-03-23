@@ -1,0 +1,73 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="720" fill="#2B3FDE"/>
+  <!-- Gradient overlays -->
+  <circle cx="1080" cy="180" r="260" fill="#3B4FEE" fill-opacity="0.5"/>
+  <circle cx="80" cy="600" r="220" fill="#1E30C8" fill-opacity="0.55"/>
+  <circle cx="1120" cy="620" r="180" fill="#3B4FEE" fill-opacity="0.35"/>
+
+  <!-- Top bar -->
+  <rect width="1200" height="32" fill="#1A2DB8"/>
+  <text x="20" y="21" font-family="Arial, sans-serif" font-size="12" fill="#C0C8F8">⊙  Official Government of India Web Portal</text>
+  <text x="980" y="21" font-family="Arial, sans-serif" font-size="12" fill="#C0C8F8">Helpline: 1800-XXX-XXXX (Toll Free)</text>
+
+  <!-- Navbar -->
+  <rect y="32" width="1200" height="58" fill="white" fill-opacity="0.07"/>
+  <!-- Logo area -->
+  <rect x="28" y="42" width="36" height="36" rx="8" fill="#3B5BDB"/>
+  <text x="34" y="65" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="white">🛡</text>
+  <text x="72" y="60" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">CivicEase</text>
+  <text x="72" y="76" font-family="Arial, sans-serif" font-size="10" fill="#B0BAF8">Citizen Services Portal</text>
+  <!-- Nav links -->
+  <text x="480" y="67" font-family="Arial, sans-serif" font-size="13" fill="white">Services ∨</text>
+  <text x="580" y="67" font-family="Arial, sans-serif" font-size="13" fill="white">Apply</text>
+  <text x="640" y="67" font-family="Arial, sans-serif" font-size="13" fill="white">Track Status</text>
+  <text x="750" y="67" font-family="Arial, sans-serif" font-size="13" fill="white">Dashboard</text>
+  <!-- Auth buttons -->
+  <rect x="940" y="45" width="82" height="30" rx="6" fill="none" stroke="white" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="963" y="65" font-family="Arial, sans-serif" font-size="12" fill="white">→  Login</text>
+  <rect x="1034" y="45" width="82" height="30" rx="6" fill="#3D5AF1"/>
+  <text x="1048" y="65" font-family="Arial, sans-serif" font-size="12" fill="white">☺  Sign Up</text>
+
+  <!-- Hero content -->
+  <!-- Badge -->
+  <rect x="28" y="122" width="218" height="28" rx="14" fill="white" fill-opacity="0.12" stroke="white" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="48" y="141" font-family="Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing="1.5" fill="white">OFFICIAL GOVERNMENT PORTAL</text>
+
+  <!-- Headline -->
+  <text x="28" y="205" font-family="Arial, sans-serif" font-size="54" font-weight="900" fill="white">Government Services,</text>
+  <text x="28" y="265" font-family="Arial, sans-serif" font-size="54" font-weight="900" fill="#F5A623">Made Simple.</text>
+
+  <!-- Subtext -->
+  <text x="28" y="318" font-family="Arial, sans-serif" font-size="16" fill="#C8D0F8">Access documents, certificates, licences, and utilities all in one place —</text>
+  <text x="28" y="340" font-family="Arial, sans-serif" font-size="16" fill="#C8D0F8">without queues, without confusion.</text>
+
+  <!-- Search bar -->
+  <rect x="28" y="366" width="490" height="50" rx="8" fill="white"/>
+  <text x="58" y="397" font-family="Arial, sans-serif" font-size="14" fill="#9CA3AF">🔍  Search for a service...</text>
+  <rect x="528" y="366" width="100" height="50" rx="8" fill="#F5A623"/>
+  <text x="554" y="397" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">Search</text>
+
+  <!-- CTA buttons -->
+  <rect x="28" y="432" width="188" height="48" rx="8" fill="#F5A623"/>
+  <text x="52" y="461" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="white">📋  Apply for Service  →</text>
+  <rect x="228" y="432" width="148" height="48" rx="8" fill="white" fill-opacity="0.15" stroke="white" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="248" y="461" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="white">📋  Track Status</text>
+
+  <!-- Stats row -->
+  <rect x="28" y="510" width="270" height="66" rx="10" fill="white" fill-opacity="0.1" stroke="white" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="52" y="542" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="white">50+</text>
+  <text x="52" y="563" font-family="Arial, sans-serif" font-size="12" fill="#B0BAF8">Services Online</text>
+
+  <rect x="310" y="510" width="270" height="66" rx="10" fill="white" fill-opacity="0.1" stroke="white" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="334" y="542" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="white">12 Lakh+</text>
+  <text x="334" y="563" font-family="Arial, sans-serif" font-size="12" fill="#B0BAF8">Applications Processed</text>
+
+  <rect x="592" y="510" width="270" height="66" rx="10" fill="white" fill-opacity="0.1" stroke="white" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="616" y="542" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="white">95%</text>
+  <text x="616" y="563" font-family="Arial, sans-serif" font-size="12" fill="#B0BAF8">Citizen Satisfaction</text>
+
+  <rect x="874" y="510" width="270" height="66" rx="10" fill="white" fill-opacity="0.1" stroke="white" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="898" y="542" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="white">24/7</text>
+  <text x="898" y="563" font-family="Arial, sans-serif" font-size="12" fill="#B0BAF8">Portal Availability</text>
+</svg>
