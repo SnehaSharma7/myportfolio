@@ -46,6 +46,25 @@ export const projects: Project[] = [
     tech: ["NextJs", "React", "Tailwind CSS", "Framer Motion"],
     note: "Developed as part of a professional role. Code and data are confidential.",
   },
+      {
+    title: "Desert Devil MMA",
+    description:
+      "Designed and developed a fighter-focused website with profile storytelling, performance highlights, and a strong personal brand presentation.",
+    preview: "/projects/client-project.png",
+    tags: ["Sports Website", "Personal Brand", "Client Project"],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    liveUrl: "https://desert-devil-mma.vercel.app/",
+    note: "Created for a real fighter using real data.",
+  },
+    {
+    title: "AI Resume Architect",
+    description:
+      "Built an AI-powered resume builder experience with guided content generation, polished templates, and a clean UX for quickly creating professional resumes.",
+    preview: "/projects/resume-architect.png",
+    tags: ["AI Product", "Resume Builder", "SaaS UX"],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "AI Integration"],
+    liveUrl: "https://ai-resume-architect-sand.vercel.app/",
+  },
   {
     title: "Freelancer CRM",
     description:
